@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+  <TITLE>Colinus_virginianus_H2</TITLE>
+  <style>
+    div.prd {
+      width: 50%;
+      float: left;
+    }
+
+    div.par {
+      width: 50%;
+      float: right;
+    }
+
+    p.clear {
+      clear: both;
+    }
+
+    .head {
+      background-color: #FFE7C6
+    }
+
+    .psd {
+      color: blue
+    }
+
+    #prd {
+      border-style: solid hidden solid hidden;
+    }
+
+    #par {
+      border-style: solid hidden solid hidden;
+    }
+
+    tr:nth-child(even){background-color: #f2f2f2}
+  </style>
+</HEAD>
+
+<BODY>
+
+  <div class="prd">
+  <h1>Colinus virginianus H2</h1>
+  </div>
+
+  <div class="par">
+  <h4>COMPLETE = 2.9; MRE =    0.041; SMAE =    0.048; SMSE =    0.004 </h4>
+  </div>
+
+  <p class="clear"></p>
+
+  <div class="prd">
+  <h2>Data & predictions</h2>
+  <TABLE id="prd">
+    <TR  class="head"><TH>data</TH> <TH>prd</TH> <TH>RE</TH>  <TH>symbol</TH> <TH>units</TH> <TH>description</TH> </TR>
+    <TR><TD> 23</TD> <TD>20.07</TD> <TD>0.1276</TD> <TD>ab</TD> <TD>d</TD> <TD>age at birth</TD></TR>
+    <TR><TD>100</TD> <TD>110.5</TD> <TD>0.1032</TD> <TD>tp</TD> <TD>d</TD> <TD>time since birth at puberty</TD></TR>
+    <TR><TD>2336</TD> <TD>2304</TD> <TD>0.01373</TD> <TD>am</TD> <TD>d</TD> <TD>life span</TD></TR>
+    <TR><TD> 26</TD> <TD>25.73</TD> <TD>0.01032</TD> <TD>Li</TD> <TD>cm</TD> <TD>ultimate total length</TD></TR>
+    <TR><TD>6.5</TD> <TD>6.645</TD> <TD>0.02247</TD> <TD>Wwb</TD> <TD>g</TD> <TD>wet weight at birth</TD></TR>
+    <TR><TD>182.9</TD> <TD>182.1</TD> <TD>0.00616</TD> <TD>Wwx</TD> <TD>g</TD> <TD>wet weight at fledging</TD></TR>
+    <TR><TD>194.2</TD> <TD>182.8</TD> <TD>0.06072</TD> <TD>Wwp</TD> <TD>g</TD> <TD>wet weight at first reproduction</TD></TR>
+    <TR><TD>34.37</TD> <TD>34.66</TD> <TD>0.008399</TD> <TD>Ww14</TD> <TD>g</TD> <TD>wet weight at 14d since birth</TD></TR>
+    <TR><TD>200</TD> <TD>206.3</TD> <TD>0.03138</TD> <TD>Wwi</TD> <TD>g</TD> <TD>ultimate wet weight</TD></TR>
+    <TR><TD colspan="2">see figure</TD> <TD>0.03599</TD> <TD>tWw0</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> wet weight</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.02021</TD> <TD>tWw0_m</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> wet weight</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.02699</TD> <TD>tJX0</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> cum. ingestion</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.0496</TD> <TD>tN0</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> cumulated number of eggs</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.04537</TD> <TD>tW</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> wet weight</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.09198</TD> <TD>tW2</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> wet weight</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.134</TD> <TD>tL</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> tarsus length</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.1616</TD> <TD>tW3</TD> <TD colspan="2">time since hatch, <font color="blue"><i>vs.</i></font> wet weight</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.08068</TD> <TD>tLe</TD> <TD colspan="2">age, <font color="blue"><i>vs.</i></font> embryo length</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>2.258</TD> <TD>aWe</TD> <TD colspan="2">age, <font color="blue"><i>vs.</i></font> embryo wet weight</TD>
+    <TR><TD colspan="2">see figure</TD> <TD>0.06037</TD> <TD>aWe2</TD> <TD colspan="2">age, <font color="blue"><i>vs.</i></font> embryo wet weight</TD>
+    <TR class="psd"><TD>0.02</TD> <TD>0.01932</TD> <TD>0.03418</TD> <TD>psd.v</TD> <TD>cm/d</TD> <TD>energy conductance</TD></TR>
+    <TR class="psd"><TD>0.8</TD> <TD>0.3948</TD> <TD>0.5065</TD> <TD>psd.kap</TD> <TD>-</TD> <TD>allocation fraction to soma</TD></TR>
+    <TR class="psd"><TD>0.95</TD> <TD>0.95</TD> <TD>  0</TD> <TD>psd.kap_R</TD> <TD>-</TD> <TD>reproduction efficiency</TD></TR>
+    <TR class="psd"><TD> 18</TD> <TD>203.7</TD> <TD>10.31</TD> <TD>psd.p_M</TD> <TD>J/d.cm^3</TD> <TD>vol-spec som maint</TD></TR>
+    <TR class="psd"><TD>0.002</TD> <TD>0.002</TD> <TD>  0</TD> <TD>psd.k_J</TD> <TD>1/d</TD> <TD>maturity maint rate coefficient</TD></TR>
+    <TR class="psd"><TD>0.8</TD> <TD>0.8028</TD> <TD>0.003453</TD> <TD>psd.kap_G</TD> <TD>-</TD> <TD>growth efficiency</TD></TR>
+  </TABLE>
+  </div>
+
+  <div class="par">
+  <h2>std parameters at 20.0&deg;C</h2>
+  <TABLE id="par">
+    <TR class="head"><TH>symbol</TH> <TH>units</TH> <TH>value</TH>  <TH>free</TH> <TH>description</TH> </TR>
+    <TR><TD>T_ref</TD> <TD>K</TD> <TD>293.1</TD> <TD>0</TD> <TD>Reference temperature</TD></TR>
+    <TR><TD>T_A</TD> <TD>K</TD> <TD>9000</TD> <TD>0</TD> <TD>Arrhenius temperature</TD></TR>
+    <TR><TD>z</TD> <TD>-</TD> <TD>2.598</TD> <TD>1</TD> <TD>zoom factor for females</TD></TR>
+    <TR><TD>F_m</TD> <TD>l/d.cm^2</TD> <TD>6.5</TD> <TD>0</TD> <TD>{F_m}, max spec searching rate</TD></TR>
+    <TR><TD>kap_X</TD> <TD>-</TD> <TD>0.4628</TD> <TD>1</TD> <TD>digestion efficiency of food to reserve</TD></TR>
+    <TR><TD>kap_P</TD> <TD>-</TD> <TD>0.1</TD> <TD>0</TD> <TD>faecation efficiency of food to faeces</TD></TR>
+    <TR><TD>v</TD> <TD>cm/d</TD> <TD>0.01932</TD> <TD>1</TD> <TD>energy conductance</TD></TR>
+    <TR><TD>kap</TD> <TD>-</TD> <TD>0.3948</TD> <TD>1</TD> <TD>allocation fraction to soma</TD></TR>
+    <TR><TD>kap_R</TD> <TD>-</TD> <TD>0.95</TD> <TD>0</TD> <TD>reproduction efficiency</TD></TR>
+    <TR><TD>p_M</TD> <TD>J/d.cm^3</TD> <TD>203.7</TD> <TD>1</TD> <TD>[p_M], vol-spec somatic maint</TD></TR>
+    <TR><TD>p_T</TD> <TD>J/d.cm^2</TD> <TD>  0</TD> <TD>0</TD> <TD>{p_T}, surf-spec somatic maint</TD></TR>
+    <TR><TD>k_J</TD> <TD>1/d</TD> <TD>0.002</TD> <TD>0</TD> <TD>maturity maint rate coefficient</TD></TR>
+    <TR><TD>E_G</TD> <TD>J/cm^3</TD> <TD>7297</TD> <TD>1</TD> <TD>[E_G], spec cost for structure</TD></TR>
+    <TR><TD>E_Hb</TD> <TD>J</TD> <TD>9266</TD> <TD>1</TD> <TD>maturity at birth</TD></TR>
+    <TR><TD>E_Hp</TD> <TD>J</TD> <TD>1.29e+06</TD> <TD>1</TD> <TD>maturity at puberty</TD></TR>
+    <TR><TD>h_a</TD> <TD>1/d^2</TD> <TD>1.821e-11</TD> <TD>0</TD> <TD>Weibull aging acceleration</TD></TR>
+    <TR><TD>s_G</TD> <TD>-</TD> <TD>0.05</TD> <TD>0</TD> <TD>Gompertz stress coefficient</TD></TR>
+    <TR><TD>E_Hx</TD> <TD>J</TD> <TD>1.259e+06</TD> <TD>1</TD> <TD>maturity at fledging</TD></TR>
+    <TR><TD>E_sperm</TD> <TD>J</TD> <TD>1.63e+04</TD> <TD>1</TD> <TD>energy in spermy, males</TD></TR>
+    <TR><TD>del_M</TD> <TD>-</TD> <TD>0.101</TD> <TD>1</TD> <TD>shape coefficient</TD></TR>
+    <TR><TD>del_Me</TD> <TD>-</TD> <TD>0.2857</TD> <TD>1</TD> <TD>shape coefficient for emnbryo length</TD></TR>
+    <TR><TD>del_Mt</TD> <TD>-</TD> <TD>0.5452</TD> <TD>1</TD> <TD>shape coefficient for tarsus length</TD></TR>
+    <TR><TD>f</TD> <TD>-</TD> <TD>  1</TD> <TD>0</TD> <TD>scaled functional response for 0-var data</TD></TR>
+    <TR><TD>f3</TD> <TD>-</TD> <TD>1.651</TD> <TD>0</TD> <TD>scaled functional response for NewsBeak</TD></TR>
+    <TR><TD>f_j_B20</TD> <TD>-</TD> <TD>2.381</TD> <TD>1</TD> <TD>scaled func res, chick weight at 14 d</TD></TR>
+    <TR><TD>f_j_JH78</TD> <TD>-</TD> <TD>1.932</TD> <TD>1</TD> <TD>scaled func res, juveniles JoneHugh1978</TD></TR>
+    <TR><TD>f_j_L62</TD> <TD>-</TD> <TD>2.134</TD> <TD>0</TD> <TD>scaled functional response for juv Lyon1962</TD></TR>
+    <TR><TD>f_mf</TD> <TD>-</TD> <TD>0.9343</TD> <TD>1</TD> <TD>scaled functional response for males&females, Bayer</TD></TR>
+    <TR><TD>k_R</TD> <TD>1/d</TD> <TD>0.7424</TD> <TD>1</TD> <TD>rate of egg production, Bayer, at T</TD></TR>
+    <TR><TD>s_m</TD> <TD>-</TD> <TD>0.9675</TD> <TD>1</TD> <TD>scaled functional response for upregulation, Bayer</TD></TR>
+    <TR><TD>t_0</TD> <TD>d</TD> <TD>  0</TD> <TD>0</TD> <TD>time at start development at T</TD></TR>
+    <TR><TD>t_N</TD> <TD>d</TD> <TD>182.5</TD> <TD>0</TD> <TD>time between clutches at T</TD></TR>
+  </TABLE>
+  </div>
+
+</BODY>
+</HTML>
