@@ -168,10 +168,8 @@ txtData.comment.tW = 'page1472, Figure 1, x-axis in the original article might b
 
 %% set weights for all real data
 weights = setweights(data, []);
-weights.WwbC1000 = 0 * weights.WwbC1000; 
-weights.WwbC1001 = 0 * weights.WwbC1001;
-weights.Ww14C1000 = 0 * weights.Ww14C1000; 
-weights.Ww14C1001 = 0 * weights.Ww14C1001;
+weights.WwbC1000 = 0.5 * weights.WwbC1000; % few datapoints (3 or 4)
+weights.Ww14C1000 = 0 * weights.Ww14C1000; % dummy data point only
 
 %% Group plots
 

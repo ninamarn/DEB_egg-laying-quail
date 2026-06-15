@@ -5,7 +5,7 @@ pets = {'Colinus_virginianus'};
 %check_my_pet(pets); 
 
 pMoA = ''; % options: 'p_Am', 'p_M', 'E_G', 'kap_X' ; k_R and kap_R affected always (in code) -- p_M and p_Am break the code for me
-pMoA_F1 = 'v'; % options: 'pM', 'EG', 'v', 'pAm', 'pAm_v', blank
+pMoA_F1 = 'pAm_v'; % options: 'pM', 'EG', 'v', 'pAm', 'pAm_v', blank
 
 switch  pMoA_F1
     case 'pM'
@@ -32,7 +32,6 @@ estim_pars;
 
  close(13:21) %close most figs with legends
 
-return
 % estim_options('results_output', -2);
 % estim_options('pars_init_method', 1);
 % estim_options('method', 'nm');
