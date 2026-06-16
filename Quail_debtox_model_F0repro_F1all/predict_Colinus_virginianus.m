@@ -5,6 +5,7 @@ function [prdData, info] = predict_Colinus_virginianus(par, data, auxData)
   
   % unpack par, data, auxData
   vars_pull(par);  vars_pull(data); vars_pull(auxData);  
+  validate = 1; % pack also the data for validation and save in .mat file --> do NOT use in estimation mode
   
   % customized filters
  if (s_ej < 0 || f_j < 1   || f_298 < 0 ||  P_EV < 0 || ...
@@ -75,7 +76,7 @@ function [prdData, info] = predict_Colinus_virginianus(par, data, auxData)
  tJX   = eval(['tJXC',num2str(auxData.trmtLabel(i))]);  % g, wet weight food
  tcJX   = eval(['tcJXC',num2str(auxData.trmtLabel(i))]);  % g, wet weight food, cummulative
 
-[EWw, EN, EWw_m, EcJX, ingestRate, Eab, EWwb, EWw14, EWw_ey ,EWw_14, t0_all, cQ_all] = get_bayer_endpoints(LEHRXQ_0, ...
+[EWw, EN, EWw_m, EcJX, ingestRate, Eab, EWwb, EWw14, tEWw_h ,tEWw_14, t0_all, cQ_all] = get_bayer_endpoints(LEHRXQ_0, ...
      upreg_start, upreg_end, startEggLaying, ...
      tspan, pars, cpars, tN, tWw, tWw_m, tcJX, TC, TC_0b, pMoA, pMoA_F1, auxData.c_X(i), auxData.trmtLabel(i)); 
 
@@ -105,14 +106,25 @@ function [prdData, info] = predict_Colinus_virginianus(par, data, auxData)
   % 
   % writematrix([t0_all; EWw_ey]', strcat('WwbC_',num2str(auxData.trmtLabel(i)), '.txt') ,'Delimiter','tab')%TRM
   % writematrix([t0_all;EWw_14]', strcat('Ww14C_',num2str(auxData.trmtLabel(i)), '.txt') ,'Delimiter','tab')%TRM  
-  end
+  
+if validate
+ vldt.(['tWwhC',num2str(auxData.trmtLabel(i))])  = tEWw_h; 
+ vldt.(['tWw14C',num2str(auxData.trmtLabel(i))]) = tEWw_14; 
+if i == 1
+    eval(['save validateF0', pMoA, '_F1', pMoA_F1 ' vldt '] )
+else
+     eval(['save validateF0', pMoA, '_F1', pMoA_F1 ' vldt -append'] )
+end
+end
+ 
+ end
   
 end
  
 
  
 % NM: the last 4 outputs of the following function were added by Marie so I keep them
-function [EWw, EN, EWw_m, EcJX, ingestRate, Eab, EWwb, EWw14, EWw_ey ,EWw_14, t0_all, cQ_all] = get_bayer_endpoints(LEHRXQ_0, upreg_start, upreg_end, startEggLaying,  ...
+function [EWw, EN, EWw_m, EcJX, ingestRate, Eab, EWwb, EWw14, tEWw_h ,tEWw_14, t0_all, cQ_all] = get_bayer_endpoints(LEHRXQ_0, upreg_start, upreg_end, startEggLaying,  ...
     tspan, par, cpar, tN, tWw, tWw_m, tJX, TC, TC_0b, pMoA, pMoA_F1, c_X, treatment)
 
     if treatment == 1  || treatment == 10 || treatment == 50 || treatment == 80  || treatment == 180  % experiment 298
@@ -279,6 +291,9 @@ function [EWw, EN, EWw_m, EcJX, ingestRate, Eab, EWwb, EWw14, EWw_ey ,EWw_14, t0
         else
             EN = spline1(tN(:,1), [t, cum_eggs]);
         end
+        EWw_ey(isnan(EWw_ey)) = []; EWw_14(isnan(EWw_14)) = []; %remove NaNs
+        tEWw_h = [t_lay_egg' , EWw_ey'];
+        tEWw_14 = [t_lay_egg' , EWw_14'];
       end  
      % time-weight: males      
     L = LEHRXQ_m(2:end,1); E = LEHRXQ_m(2:end,2); E_R = LEHRXQ_m(2:end,4); % cm, J, J, stuct, length, energy in reserve, energy in reprod reserve

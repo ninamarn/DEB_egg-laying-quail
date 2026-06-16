@@ -172,63 +172,7 @@ weights.WwbC1000 = 0.5 * weights.WwbC1000; % few datapoints (3 or 4)
 weights.Ww14C1000 = 0 * weights.Ww14C1000; % dummy data point only
 
 %% Group plots
-
-% numberOfTreaments = length(treatment);
-% 
-% switch numberOfTreaments
-%     
-% case 2
-        
-%         figTitle = {['C',num2str(treatment(1)),', ','C',num2str(treatment(2))]};    
-%         set1 = {'tWwC',num2str(treatment(1)),', ','tWwC',num2str(treatment(2))}; 
-%         set2 = {'tWwmC',num2str(treatment(1)),', ','tWwmC',num2str(treatment(2))}; 
-%         set3 = {'tNC',num2str(treatment(1)),', ','tN',num2str(treatment(2))};
-%         set4 = {'tJXC',num2str(treatment(1)),', ','tJXC',num2str(treatment(2))}; 
-%         metaData.grp.sets = {set1, set2, set3, set4};
-%         metaData.grp.comment = {figTitle, figTitle, figTitle, figTitle};
-
-%         figTitle = {'controls: 299, 298'};    
-%         set1 = {'tW', 'tWwC0', 'tWwC1'}; label1 = {'1978 control','299','298'} ;
-%         set2 = {'tW', 'tWwmC0', 'tWwmC1'}; label2 = {'1978 control','299','298'} ;
-%         set3 = {'tNC0', 'tNC1'}; label3 = {'299','298'} ;
-%         set4 = {'tJXC0', 'tJXC1'};  label4 = {'299','298'} ;
-%         metaData.grp.sets = {set1, set2, set3, set4};
-%         metaData.grp.subtitle = {figTitle, figTitle, figTitle, figTitle};
-%         metaData.grp.label = {label1, label2, label3, label4};
-        
-% figTitle = {'treatments 299: 0, 500, 500 recovery'};    
-%         set1 = {'tWwC0', 'tWwC500', 'tWwC501'}; 
-%         set2 = {'tWwmC0', 'tWwmC500', 'tWwmC501'}; 
-%         set3 = {'tNC0', 'tNC500', 'tNC501'};
-%         set4 = {'tJXC0', 'tJXC500', 'tJXC501'}; 
-%         metaData.grp.sets = {set1, set2, set3, set4};
-%         metaData.grp.comment = {figTitle, figTitle, figTitle, figTitle};
-   
-% figTitle = {'treatments 299: 0, 500 recov., 1000 recov.'};    
-%         set1 = {'tWwC0', 'tWwC501', 'tWwC1001'}; 
-%         set2 = {'tWwmC0', 'tWwmC501', 'tWwmC1001'}; 
-%         set3 = {'tNC0', 'tNC501', 'tNC1001'};
-%         set4 = {'tJXC0', 'tJXC501', 'tJXC1001'}; 
-%         metaData.grp.sets = {set1, set2, set3, set4};
-%         metaData.grp.comment = {figTitle, figTitle, figTitle, figTitle};
-
-% figTitle = {'treatments 299: 0, 500 recov., 1000 recov., 1000 no recov.'};    
-%         set1 = {'tWwC0', 'tWwC501', 'tWwC1001', 'tWwC1000'}; 
-%         set2 = {'tWwmC0', 'tWwmC501', 'tWwmC1001', 'tWwmC1000'}; 
-%         set3 = {'tNC0', 'tNC501', 'tNC1001', 'tNC1000'};
-%         set4 = {'tJXC0', 'tJXC501', 'tJXC1001', 'tJXC1000'}; 
-%         metaData.grp.sets = {set1, set2, set3, set4};
-%         metaData.grp.comment = {figTitle, figTitle, figTitle, figTitle};
-
-%         figTitle = {'exp 299: 1000rec,  control'};
-%         set1 = {'tWwC1001','tWwC0'}; 
-%         set2 = {'tWwmC1001','tWwmC0'}; 
-%         set3 = {'tNC1001', 'tNC0'};
-%         set4 = {'tJXC1001','tJXC0'}; 
-%         metaData.grp.sets = {set1, set2, set3, set4};
-%         metaData.grp.comment = {figTitle, figTitle, figTitle, figTitle};
-
-        figTitle = {'exp 299: 1000, 1000rec, 500, 500rec, 250, control'};
+    figTitle = {'exp 299: 1000, 1000rec, 500, 500rec, 250, control'};
         set1 = {'tWwC1000','tWwC1001','tWwC500','tWwC501','tWwC250','tWwC0'}; 
         set2 = {'tWwmC1000','tWwmC1001','tWwmC500','tWwmC501','tWwmC250','tWwmC0'}; 
         set3 = {'tNC1000','tNC1001','tNC500', 'tNC501', 'tNC250', 'tNC0'};
@@ -246,22 +190,6 @@ weights.Ww14C1000 = 0 * weights.Ww14C1000; % dummy data point only
         metaData.grp.sets = {set1, set2, set3, set4, set5, set6, set7, set8, set9, set10};
         metaData.grp.comment = {figTitle, figTitle, figTitle, figTitle, figTitle, figTitle2, figTitle2, figTitle2, figTitle2, figTitle2};
 % 
-        % figTitle299 = {'exp 299: 1000, 1000rec, 500, 500rec, 250, control'};
-        % set1 = {'tW', 'tWwC1000','tWwC1001','tWwC500','tWwC501','tWwC250','tWwC0'}; 
-        % set2 = {'tW', 'tWwmC1000','tWwmC1001','tWwmC500','tWwmC501','tWwmC250','tWwmC0'}; 
-        % set3 = {'tNC1000','tNC1001','tNC500', 'tNC501', 'tNC250', 'tNC0'};
-        % set4 = {'tJXC1000','tJXC1001','tJXC500','tJXC501','tJXC250','tJXC0'}; 
-% %        experiment 298:
-%         figTitle298 = {'exp 298: 180, 80, 50, 10, 0'};
-%         set5 = {'tW', 'tWwC180', 'tWwC80', 'tWwC50', 'tWwC10','tWwC1'};
-%         set6 = {'tW', 'tWwmC180','tWwmC80', 'tWwmC50', 'tWwmC10','tWwmC1'}; 
-%         set7 = {'tNC180', 'tNC80', 'tNC50', 'tNC10','tNC1'}; 
-%         set8 = {'tJXC180','tJXC80', 'tJXC50', 'tJXC10','tJXC1'}; 
-%        the plots:
-        % metaData.grp.sets = {set1, set2, set3, set4, set5, set6, set7, set8};
-        % metaData.grp.subtitle = {figTitle299, figTitle299, figTitle299, figTitle299,  ...
-        % figTitle298, figTitle298, figTitle298, figTitle298};
-
   
 %% model
 TK1 = 'The temperature, food density and  concentration in food are constant except for females upregulating feeding';
@@ -288,9 +216,9 @@ bibkey = 'Bayer299245'; type = 'Misc'; bib = ...
 'howpublished = {Control data from Bayer Crop Science report M-299245-02-1 - contact bayer for accesing the report via their website}';
 metaData.biblist.(bibkey) = ['''@', type, '{', bibkey, ', ' bib, '}'';'];
 %
-% bibkey = 'Bayer298723'; type = 'Misc'; bib = ...
-% 'howpublished = {Data from Bayer Crop Science report M-298723-01-1 - contact bayer for accesing the report via their website}';
-% metaData.biblist.(bibkey) = ['''@', type, '{', bibkey, ', ' bib, '}'';'];
+bibkey = 'Bayer298723'; type = 'Misc'; bib = ...
+'howpublished = {Data from Bayer Crop Science report M-298723-01-1 - contact bayer for accesing the report via their website}';
+metaData.biblist.(bibkey) = ['''@', type, '{', bibkey, ', ' bib, '}'';'];
 %
 bibkey = 'JoneHugh1978'; type = 'Article'; bib = [ ... 
 'author = {Jones, J. E. and Hughes, B. L.}, ' ... 
