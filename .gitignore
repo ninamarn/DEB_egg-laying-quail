@@ -1,0 +1,8 @@
+*.asv
+*~$*
+*.DS_store
+TOX_discussions_interrim
+.pptx
+.docx
+.pdf
+
