@@ -6,7 +6,15 @@ function  plot_FigDiff(Wwh14, plotting, prdData)
 % trmtLabel      = [1; 10; 50; 80; 180]; % treatment labels, ppm study 298
 % trmtLabel      = [0; 250; 501; 500;  1001; 1000]; % treatment labels, ppm study 299
 
-MSize = 7; LWidth = 1; LSty = ':';
+MSize = 6; LWidth = 1; LSty = ':';
+lightGray = [0.8 0.8 0.8]; % 
+gray = [0.6 0.6 0.6]; % 
+black = [0 0 0]; % black
+red = [1 0 0.2]; %red  
+blue = [0 0.2 0.8]; % blue 
+
+TCol = black ; pTCol = red; % treatment color
+RCol = gray ; pRCol = blue; % recovery color
 
 x = [10; 50; 80; 180; 250; 500; 1000];
 x_r = [ 501;  1001]; % recovery
@@ -139,10 +147,10 @@ if plotting %% plotting
     subplot(1,2,1)
     % for ii = 1: length(dWwb) 
     hold on
-errorbar(x, y_Wwh, y_WwhStd, 'o')
-errorbar(x_r, y_Wwh_r, y_WwhStd_r, 'o')
-plot(x,py_Wwh, 'ko', 'MarkerFaceColor', 'b', 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
-plot(x_r,py_Wwh_r, 'ko', 'MarkerFaceColor', 'r', 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
+errorbar(x, y_Wwh, y_WwhStd, 's','MarkerFaceColor', TCol, 'Color', TCol, 'MarkerSize', MSize+3, 'LineWidth', LWidth)
+errorbar(x_r, y_Wwh_r, y_WwhStd_r, 's','MarkerFaceColor', RCol, 'Color', RCol, 'MarkerSize', MSize+3, 'LineWidth', LWidth)
+plot(x,py_Wwh, 'ko', 'MarkerFaceColor', pTCol, 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
+plot(x_r,py_Wwh_r, 'ko', 'MarkerFaceColor', 'w', 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
 % end
 xticks([10 50 80 180 250 500 1000])
 % set(gcaF0, 'GridAlpha', 0.1)
@@ -154,10 +162,10 @@ ylabel('% reduction relative to control')
 
 subplot(1,2,2)
 hold on
-errorbar(x, y_Ww14, y_Ww14Std, 'o')
-errorbar(x_r, y_Ww14_r, y_Ww14Std_r, 'o')
-plot(x,py_Ww14, 'ko', 'MarkerFaceColor', 'b', 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
-plot(x_r,py_Ww14_r, 'ko', 'MarkerFaceColor', 'r', 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
+errorbar(x, y_Ww14, y_Ww14Std, 's','MarkerFaceColor', TCol, 'Color', TCol, 'MarkerSize', MSize+3, 'LineWidth', LWidth)
+errorbar(x_r, y_Ww14_r, y_Ww14Std_r, 's','MarkerFaceColor', RCol, 'Color', RCol, 'MarkerSize', MSize+3, 'LineWidth', LWidth)
+plot(x,py_Ww14, 'ko', 'MarkerFaceColor', pTCol, 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
+plot(x_r,py_Ww14_r, 'ko', 'MarkerFaceColor', 'w', 'MarkerSize', MSize, 'LineWidth', LWidth, 'LineStyle', LSty)
 title('14-day chicks')
 xlabel('FLU (ppm)')
 ylabel('% reduction relative to control')

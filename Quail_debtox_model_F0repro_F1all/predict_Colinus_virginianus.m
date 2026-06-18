@@ -5,7 +5,8 @@ function [prdData, info] = predict_Colinus_virginianus(par, data, auxData)
   
   % unpack par, data, auxData
   vars_pull(par);  vars_pull(data); vars_pull(auxData);  
-  validate = 1; % pack also the data for validation and save in .mat file --> do NOT use in estimation mode
+  validate = 0; % pack also the data for validation and save in .mat file --> do NOT use in estimation mode. This data is for 
+  % wet weight of hatchlings and 14day chicks over time, as it's not used in parameter estimation but will showcase the behaviour of the model
   
   % customized filters
  if (s_ej < 0 || f_j < 1   || f_298 < 0 ||  P_EV < 0 || ...

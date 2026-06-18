@@ -1,23 +1,23 @@
-clear all; %clc; close all; 
+clear all; clc; close all; 
 global pets 
 global  ingestRate  pMoA_F1 pMoA
 pets = {'Colinus_virginianus'}; 
 %check_my_pet(pets); 
 
 pMoA = ''; % options: 'p_Am', 'p_M', 'E_G', 'kap_X' ; k_R and kap_R affected always (in code) -- p_M and p_Am break the code for me
-pMoA_F1 = 'v'; % options: 'pM', 'EG', 'v', 'pAm', 'pAm_v', blank
+pMoA_F1 = 'EG'; % options: 'pAm', 'v', 'pAm_v', 'pM', 'EG',  blank (or 'no')
 
 switch  pMoA_F1
+    case 'pAm'
+        pets = {'Colinus_virginianus_pAm'};
+    case 'v'
+        pets = {'Colinus_virginianus_v'};
+    case 'pAm_v'
+        pets = {'Colinus_virginianus_pAm_v'};    
     case 'pM'
         pets = {'Colinus_virginianus_pM'};
     case 'EG'
-        pets = {'Colinus_virginianus_EG'};
-    case 'v'
-        pets = {'Colinus_virginianus_v'};
-    case 'pAm'
-        pets = {'Colinus_virginianus_pAm'};
-    case 'pAm_v'
-        pets = {'Colinus_virginianus_pAm_v'};    
+        pets = {'Colinus_virginianus_EG'};    
 end
 
 
@@ -45,7 +45,7 @@ estim_pars;
 % estim_pars; 
 % 
 % 
-
+% return  %<--- if running estimation, you do not necessarily need this part onwards
 %%
 switch  pMoA_F1
     case 'no'
