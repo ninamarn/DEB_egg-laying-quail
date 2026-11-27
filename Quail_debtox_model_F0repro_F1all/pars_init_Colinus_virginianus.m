@@ -3,20 +3,12 @@ function [par, metaPar, txtPar] = pars_init_Colinus_virginianus(~)
 metaPar.model = 'nat'; 
 
 %% tox parameters
-% init: 0.0002475 % 30 % prev version (2025): 8.679
 par.c_0 = 8.617;   free.c_0   = 1;   units.c_0 = 'mol/g';      label.c_0 = 'no effect concentration'; 
-% init:30.99 % 60  % prev version (2024): 88.04
-par.c_T = 73.28;    free.c_T   = 1;   units.c_T = 'mol/g';      label.c_T = 'tolerance concentration'; 
-% 1.964% prev version (2024): 1.555
-par.k_e =  1.692;    free.k_e   = 1;   units.k_e = '1/d';        label.k_e = 'elimination rate at T'; 
-% 0.4421 % prev version (2024): 1
-par.s_ej = 1.031;   free.s_ej  = 1;   units.s_ej = '-';         label.s_ej = 'stress factor, F1 tox data'; 
-% P_EV = 0.3675; % prev version (2024):
-par.P_EV = 1.082;   free.P_EV  = 1;   units.P_EV = 'molE/ molV';label.P_EV = 'partition coeff between reserve and structure'; 
+par.c_T = 73.28;    free.c_T   = 1;   units.c_T = 'mol/g';      label.c_T = 'tolerance concentration';par.k_e =  1.692;    free.k_e   = 1;   units.k_e = '1/d';        label.k_e = 'elimination rate at T'; 
+par.s_ej = 1;   free.s_ej  = 0;   units.s_ej = '-';         label.s_ej = 'stress factor, F1 tox data';par.P_EV = 1.082;   free.P_EV  = 1;   units.P_EV = 'molE/ molV';label.P_EV = 'partition coeff between reserve and structure'; 
 
 %% control parameters 299
 par.f = 0.93;       free.f   = 0;   units.f = '-';        label.f    = 'sc. fun. res, F1 299'; 
-% par.f_j = 2.434;  
 par.f_j = 2.178;  free.f_j  = 0;   units.f_j = '-';      label.f_j  = 'sc. fun. res, F1 299'; 
 par.k_R = 0.728;    free.k_R  = 0;   units.k_R = '1/d';    label.k_R  = 'rate of egg prod, at T, 299'; 
 par.kap_X = 0.4651 ;free.kap_X = 0;   units.kap_X = '-';        label.kap_X = 'digestion efficiency of food to reserve'; 
@@ -27,7 +19,6 @@ par.E_Hb = 8228; free.E_Hb  = 0;   units.E_Hb = 'J';         label.E_Hb = 'matur
 
 %% control parameters 298
 par.f_298  = 0.92;  free.f_298  = 0;   units.f_298  = '-';     label.f_298 = 'scaled fun. res. exp 298'; 
-% par.f_j298 = 2.399;   
 par.f_j298 = 1.978; free.f_j298 = 0;   units.f_j298 = '-';     label.f_j298 = 'sc. fun. res, F1 298'; 
 par.k_R298 = 0.5162;  free.k_R298 = 0;   units.k_R298 = '1/d';   label.k_R298 = 'rate of egg prod, at T, 298'; 
 par.kap_X298 = 0.5651 ;free.kap_X298 = 0;   units.kap_X298 = '-';        label.kap_X298 = 'digestion efficiency of food to reserve'; 

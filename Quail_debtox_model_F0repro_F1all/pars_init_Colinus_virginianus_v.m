@@ -3,20 +3,13 @@ function [par, metaPar, txtPar] = pars_init_Colinus_virginianus_v(~)
 metaPar.model = 'nat'; 
 
 %% tox parameters
-% no F1: 8.679; prev version: 10.02
 par.c_0 = 11.67;   free.c_0   = 1;   units.c_0 = 'mol/g';      label.c_0 = 'no effect concentration'; 
-% no F1: 88.04; previously: 92.8
-par.c_T = 85.33;    free.c_T   = 1;   units.c_T = 'mol/g';      label.c_T = 'tolerance concentration'; 
-% no F1: 1.555; previously: 3.381
-par.k_e =  3.372 ;    free.k_e   = 1;   units.k_e = '1/d';        label.k_e = 'elimination rate at T'; 
-% -previously: 3.382
+par.c_T = 85.33;    free.c_T   = 1;   units.c_T = 'mol/g';      label.c_T = 'tolerance concentration';par.k_e =  3.372 ;    free.k_e   = 1;   units.k_e = '1/d';        label.k_e = 'elimination rate at T';
 par.s_ej = 0.5182;   free.s_ej  = 1;   units.s_ej = '-';         label.s_ej = 'stress factor, F1 tox data'; 
-% no F1: = 1.287; previously: 1.222
 par.P_EV = 1.182 ;   free.P_EV  = 1;   units.P_EV = 'molE/ molV';label.P_EV = 'partition coeff between reserve and structure'; 
 
 %% control parameters 299
 par.f = 0.93;       free.f   = 0;   units.f = '-';        label.f    = 'sc. fun. res, F1 299'; 
-% par.f_j = 2.434;  
 par.f_j = 2.178;  free.f_j  = 0;   units.f_j = '-';      label.f_j  = 'sc. fun. res, F1 299'; 
 par.k_R = 0.728;    free.k_R  = 0;   units.k_R = '1/d';    label.k_R  = 'rate of egg prod, at T, 299'; 
 par.kap_X = 0.4651 ;free.kap_X = 0;   units.kap_X = '-';        label.kap_X = 'digestion efficiency of food to reserve'; 
@@ -27,7 +20,6 @@ par.E_Hb = 8228; free.E_Hb  = 0;   units.E_Hb = 'J';         label.E_Hb = 'matur
 
 %% control parameters 298
 par.f_298  = 0.92;  free.f_298  = 0;   units.f_298  = '-';     label.f_298 = 'scaled fun. res. exp 298'; 
-% par.f_j298 = 2.399;   
 par.f_j298 = 1.978; free.f_j298 = 0;   units.f_j298 = '-';     label.f_j298 = 'sc. fun. res, F1 298'; 
 par.k_R298 = 0.5162;  free.k_R298 = 0;   units.k_R298 = '1/d';   label.k_R298 = 'rate of egg prod, at T, 298'; 
 par.kap_X298 = 0.5651 ;free.kap_X298 = 0;   units.kap_X298 = '-';        label.kap_X298 = 'digestion efficiency of food to reserve'; 

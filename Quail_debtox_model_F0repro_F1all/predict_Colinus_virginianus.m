@@ -89,7 +89,7 @@ function [prdData, info] = predict_Colinus_virginianus(par, data, auxData)
   if isnan(EWwb) || isnan(EWw14)
     info = 0; prdData = []; return
   end
-    auxData.(['EabC',num2str(auxData.trmtLabel(i))])  = Eab; 
+  auxData.(['EabC',num2str(auxData.trmtLabel(i))])  = Eab 
   prdData.(['tWwC',num2str(auxData.trmtLabel(i))])  = EWw; 
   prdData.(['tWwmC',num2str(auxData.trmtLabel(i))]) = EWw_m; 
   prdData.(['tcJXC',num2str(auxData.trmtLabel(i))])  = EcJX;
